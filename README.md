@@ -1,5 +1,8 @@
 # Point-source
 
+> [!WARNING]
+> This website has been discontinued due to a lack of users and unjustified maintenance costs.
+
 Point-source is an astrophysics RAG assistant.
 It lets you chat with papers and get grounded, citation-oriented answers from a curated scientific corpus.
 
